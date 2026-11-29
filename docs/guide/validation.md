@@ -517,6 +517,12 @@ and on NuGet as [`IdeaBlade.Validation`](https://www.nuget.org/packages/IdeaBlad
   shared by the client and the server, instead of validators created in client code. The same
   rules run in TypeScript and in .NET, and conditions and expressions run in a safe interpreter,
   with no `eval`.
+- **An editor for the rules.** [IdeaBlade Validation Editor](https://github.com/Breeze/ideablade-validation-editor),
+  a desktop app for Windows, macOS and Linux, edits that metadata through forms instead of raw
+  JSON. It reads your model types and properties from Breeze metadata, as the server's `Metadata`
+  endpoint returns it, and checks the rules with the library itself as you type. It also prints
+  the rules in plain English, or exports them as PDF, one statement per rule ("Date of birth must
+  be on or before today"), for the people who decide on the rules but don't read JSON or code.
 - **Not only entities.** It validates any object: a view model, a form's model, a search filter.
   A view model's property can take the Breeze rules of an entity's property, so a dialog that
   edits a copy of a customer's name checks the same `required` and `maxLength` as the entity.
@@ -552,6 +558,7 @@ in an Angular and a React version.
 ## See also
 
 - [IdeaBlade Validation](https://github.com/Breeze/ideablade-validation) — rules shared by client and server, for entities and other objects, working with Breeze
+- [IdeaBlade Validation Editor](https://github.com/Breeze/ideablade-validation-editor) — a desktop editor for those rules, which also prints them in plain English
 - [Saving changes](/guide/saving-changes)
 - [Metadata](/metadata/)
 - API: [Validator](/api/classes/Validator), [ValidationError](/api/classes/ValidationError), [ValidationOptions](/api/classes/ValidationOptions), [EntityAspect](/api/classes/EntityAspect)
