@@ -509,7 +509,9 @@ For a single validator you can pass `messageTemplate` in its context. You can al
 Breeze validates entities, one at a time, with validators attached to their types: the ones
 the server's metadata brings, and the ones you add in code. For many applications that is all
 they need. [IdeaBlade Validation](https://github.com/Breeze/ideablade-validation), from the
-team behind Breeze, goes much further, and works together with Breeze rather than replacing it.
+team behind Breeze, goes much further: it is a cross-platform rules engine for validation, in
+TypeScript and .NET, that validates live data continuously, on the client and on the server. It
+works together with Breeze rather than replacing it.
 It is on npm as [`ideablade-validation`](https://www.npmjs.com/package/ideablade-validation)
 and on NuGet as [`IdeaBlade.Validation`](https://www.nuget.org/packages/IdeaBlade.Validation).
 
@@ -557,7 +559,7 @@ in an Angular and a React version.
 
 ## See also
 
-- [IdeaBlade Validation](https://github.com/Breeze/ideablade-validation) — rules shared by client and server, for entities and other objects, working with Breeze
+- [IdeaBlade Validation](https://github.com/Breeze/ideablade-validation) — a rules engine for validation, with rules shared by client and server, for entities and other objects, working with Breeze
 - [IdeaBlade Validation Editor](https://github.com/Breeze/ideablade-validation-editor) — a desktop editor for those rules, which also prints them in plain English
 - [Saving changes](/guide/saving-changes)
 - [Metadata](/metadata/)
