@@ -33,6 +33,7 @@ const docsSidebar = [
       { text: 'What is Breeze?', link: '/guide/what-is-breeze' },
       { text: 'Getting started', link: '/guide/getting-started' },
       { text: 'Configuration', link: '/guide/configuration' },
+      { text: 'AI assistants', link: '/guide/ai-assistants' },
       { text: 'Migrating from 2.x', link: '/guide/migrating-from-2x' },
       // The same table is on the server site, at /guide/versions there. Change both together.
       { text: 'Versions', link: '/guide/versions' },
