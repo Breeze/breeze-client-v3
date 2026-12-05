@@ -153,3 +153,5 @@ it.
 - [Querying](/query/) — predicates, projections, `expand`, querying the cache
 - [Inside the entity](/guide/inside-the-entity) — `entityAspect`, entity state, original values
 - [Migrating from 2.x](/guide/migrating-from-2x) — if you have an existing application
+- [AI assistants](/guide/ai-assistants) — give your coding assistant Breeze 3's docs, not
+  its memories of 2.x

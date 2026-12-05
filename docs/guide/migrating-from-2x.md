@@ -6,6 +6,11 @@ The canonical version of this list lives in
 [UPGRADE.md](https://github.com/Breeze/breeze-client-v3/blob/master/UPGRADE.md) in the
 repository, and is kept in step with the code.
 
+::: tip Migrating with an AI assistant?
+It most likely remembers Breeze 2.x and will write 2.x code with confidence. Give it these docs
+instead: see [AI assistants](/guide/ai-assistants).
+:::
+
 ## 1. Install
 
 ```bash
