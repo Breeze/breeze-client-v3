@@ -5,6 +5,12 @@ from 2.x is covered in [UPGRADE.md](./UPGRADE.md).
 
 ---
 
+## 3.0.2 - 2026-12-09
+
+### Fixed
+
+Self-referencing entity in a EF Core response was merged incorrectly as Detached, [breeze-client issue 87](https://github.com/Breeze/breeze-client/issues/87).
+
 ## 3.0.1 — 2026-11-23
 
 ### Fixed

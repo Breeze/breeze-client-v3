@@ -1,6 +1,6 @@
 {
   "name": "breeze-client",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Breeze data management for JavaScript clients",
   "type": "module",
   "license": "MIT",
@@ -135,7 +135,9 @@
     "entity",
     "model",
     "typescript",
-    "esm"
+    "esm",
+    "persistence",
+    "ideablade"
   ],
   "peerDependencies": {
     "rxjs": ">=7.0.0",

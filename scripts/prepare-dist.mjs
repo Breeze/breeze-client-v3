@@ -12,9 +12,13 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const dist = join(root, 'dist');
+const breezejs = join(dist, 'breeze.js');
+const breezeDts = join(dist, 'breeze.d.ts');
+const enumjs = join(dist, 'core/enum.js');
+const enumDts = join(dist, 'core/enum.d.ts');
 
-if (!existsSync(dist)) {
-  console.error('prepare-dist: dist/ does not exist - run tsc first');
+if (!existsSync(dist) || !existsSync(breezejs) || !existsSync(breezeDts)) {
+  console.error('prepare-dist: dist/ does not exist or is incomplete - run tsc first');
   process.exit(1);
 }
 
@@ -102,6 +106,18 @@ for (const [command, distPath] of Object.entries(pkg.bin ?? {})) {
   copyFileSync(from, join(dist, name));
   copied.push(`${name} (bin: ${command})`);
 }
+
+const prependSync = (filePath, newData) => {
+  const existingData = existsSync(filePath) ? readFileSync(filePath, 'utf8') : '';
+  writeFileSync(filePath, newData + existingData, 'utf8');
+};
+
+// Prepend version and copyright to the main entry point and to enum.js, which is typically first in the bundle.
+const preamble = "/*! Breeze version " + pkg.version + " Copyright (c) 2012-2026 IdeaBlade */\n";
+prependSync(breezejs, preamble);
+prependSync(breezeDts, preamble);
+prependSync(enumjs, preamble);
+prependSync(enumDts, preamble);
 
 console.log(`prepare-dist: dist/package.json written (${Object.keys(published.exports).length} exports), copied ${copied.join(', ')}`);
 console.log('             `npm pack dist` now produces a tarball you can npm install from a path.');

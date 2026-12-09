@@ -333,14 +333,14 @@ describe("Query Misc", () => {
 
   });
 
-  // test for issue #
+  // test for https://github.com/Breeze/breeze-client/issues/87
   test("self-referencing entity", async () => {
     expect.hasAssertions();
-    const em1 = TestFns.newEntityManager();
     let empId;
     {
       // Create the employee rather than look for one outside the pristine ids (1-10): the
       // only such employee used to be one bugs.spec.ts inserted earlier in the run.
+      const em1 = TestFns.newEntityManager();
       const emp1 = em1.createEntity(Employee, {
         lastName: "Doe",
         firstName: "Jane",
@@ -354,8 +354,9 @@ describe("Query Misc", () => {
       expect(sr.entities.length).toEqual(1);
     }
     {
+      const em2 = TestFns.newEntityManager();
       const q2 = EntityQuery.from("EmployeesNoTracking").where("employeeID", "eq", empId).expand("manager");
-      const qr2 = await em1.executeQuery(q2);
+      const qr2 = await em2.executeQuery(q2);
       expect(qr2.results.length).toEqual(1);
       const emp2 = qr2.results[0];
       expect(emp2.entityAspect.entityState).toEqual(EntityState.Unchanged);
