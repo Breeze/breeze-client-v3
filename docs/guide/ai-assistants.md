@@ -34,9 +34,8 @@ Breeze code, rather than answering from memory.
 
 1. **Run the server.** Follow
    [Run it in Docker](https://github.com/Breeze/ideablade-docs#run-it-in-docker) in its README.
-   Then sign in to its admin page at `http://localhost:5280` and update each source once. The
-   first update reads and embeds everything: about half an hour with an NVIDIA GPU, several
-   hours on a CPU alone.
+   On its first start it downloads the documentation ready to search, and from then on it updates
+   itself once a week. Its admin page is at `http://localhost:5280`.
 
 2. **Add the MCP server** to Claude Code, for every project:
 
