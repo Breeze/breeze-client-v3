@@ -553,13 +553,13 @@ installBreezeValidators(em.metadataStore, validationService);
 validationService.validateEntityStore(breezeEntityStore(em)).subscribe((result) => { /* ... */ });
 ```
 
-Its [Breeze documentation](https://github.com/Breeze/ideablade-validation/blob/main/docs/breeze.md)
+Its [Breeze documentation](https://breeze.github.io/ideablade-validation/breeze)
 covers each of these, and [TempHire](https://github.com/Breeze/temphire.angular) uses all of them,
 in an Angular and a React version.
 
 ## See also
 
-- [IdeaBlade Validation](https://github.com/Breeze/ideablade-validation) — a rules engine for validation, with rules shared by client and server, for entities and other objects, working with Breeze
+- [IdeaBlade Validation](https://breeze.github.io/ideablade-validation/) — a rules engine for validation, with rules shared by client and server, for entities and other objects, working with Breeze: guides and API reference
 - [IdeaBlade Validation Editor](https://github.com/Breeze/ideablade-validation-editor) — a desktop editor for those rules, which also prints them in plain English
 - [Saving changes](/guide/saving-changes)
 - [Metadata](/metadata/)
